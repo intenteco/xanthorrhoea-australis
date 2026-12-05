@@ -1,0 +1,43 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/xanthorrhoea-australis>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Xanthorrhoea australis R.Br." ;
+    dwc:vernacularName "Austral Grass Tree" ;
+    dwc:family "Xanthorrhoeaceae" ;
+    dwc:order "Asparagales" ;
+    dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2904657> ;
+    ecopunk:gbifUsageKey "2779447"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "8494"^^xsd:integer ;
+    ecopunk:domesticationStatus "indigenous_biocultural_cultivar" ;
+    ecopunk:fireResponse "pyrophilic_apical_meristem_flowering" ;
+    ecopunk:maxHeightM "3.2"^^xsd:double ;
+    ecopunk:canopyWidthM "2.1"^^xsd:double ;
+    ecopunk:rootDepthM "1.6"^^xsd:double ;
+    ecopunk:leafMassPerAreaGm2 "245.0"^^xsd:double ;
+    ecopunk:leafDryMatterContentMgG "490.0"^^xsd:double ;
+    ecopunk:leafNitrogenMgG "9.8"^^xsd:double ;
+    ecopunk:seedDryMassMg "18.5"^^xsd:double ;
+    prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/node/apni/2904657> .
+
+
+<https://ecopunk.org/entity/taxa/wallabia-bicolor> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/xanthorrhoea-australis> .
+
+{
+    ?bird ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/xanthorrhoea-australis> ;
+          ecopunk:landsOnBough ?tree .
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/xanthorrhoea-australis> .
+} => {
+    ?tree ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/xanthorrhoea-australis#morph_bough_perch_deflection> ;
+          ecopunk:emitsTopic <https://ecopunk.org/topic/bough_perch_impulse> .
+} .
+
+{
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/xanthorrhoea-australis> ;
+          ecopunk:plantedOnSlopedTerrain ?cell .
+} => {
+    ?tree ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/xanthorrhoea-australis#joint_taproot_tip> .
+} .

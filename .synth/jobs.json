@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-xanthorrhoea-australis",
+      "kind": "compile",
+      "source": "source/xanthorrhoea-australis.vibe",
+      "out": "dist/xanthorrhoea-australis.hmc"
+    }
+  ]
+}
