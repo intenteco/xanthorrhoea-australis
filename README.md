@@ -15,7 +15,7 @@
 - **National Authority URI:** [`https://id.biodiversity.org.au/name/apni/69614`](https://id.biodiversity.org.au/name/apni/69614)
 - **Custodial Country:** Wiradjuri Country, Ngarigo Country, Ngunnawal Country, Wurundjeri Country
 - **Habitat & Ecological Role:** Sclerophyll eucalypt woodlands, rocky slopes, and fire-adapted ridges.
-- **Extraction & Upgrade Lineage:** Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{flora.rs,talbingo_vegetation.rs,taxon_bindings.rs}.
+- **Extraction & Upgrade Lineage:** Extracted & upgraded from <workspace>/poiesis/game-demo/crates/rolling-commons-shell/src/{flora.rs,talbingo_vegetation.rs,taxon_bindings.rs}.
 
 ## 2. Authored Anatomical Parts & Multi-Clip Kinetics (`59` parts, `72` morphism calls)
 

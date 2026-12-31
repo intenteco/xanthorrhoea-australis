@@ -35,7 +35,7 @@ pure fn on_tick(wind_speed_ms: f64, time_s: f64, perch_load_kg: f64, browsed_rat
 
 pure fn summarize_observation(canopy_lai: f64, fruit_load_kg: f64, soil_moisture: f64) {
     return {
-        taxon_iri: "https://ecopunk.org/entity/taxa/xanthorrhoea-australis",
+        taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/xanthorrhoea-australis",
         domestication_status: "indigenous_biocultural_cultivar",
         canopy_lai: canopy_lai,
         fruit_load_kg: fruit_load_kg,
@@ -44,3 +44,9 @@ pure fn summarize_observation(canopy_lai: f64, fruit_load_kg: f64, soil_moisture
 }
 
 let sample = on_tick(7.5, 1.4, 1.2, 0.1);
+
+let host_dispatch = capability.invoke("biosphere.fauna.step_kinematics", {
+    entity_iri: "https://ns.civics.au/entity/taxa/xanthorrhoea-australis",
+    asset_class: "fauna",
+    state: sample
+});

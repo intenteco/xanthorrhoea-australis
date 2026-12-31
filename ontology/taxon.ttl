@@ -21,7 +21,7 @@
 @prefix qualia: <urn:qualia:taxon:> .
 
 qualia:xanthorrhoea_australis a dwc:Taxon , rdfs:Class , dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:xanthorrhoea_australis> , <https://www.gbif.org/species/2779855> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:xanthorrhoea_australis> , <https://www.gbif.org/species/2779855> ;
     dct:identifier <urn:qualia:taxon:xanthorrhoea_australis> , <did:q42:taxon:xanthorrhoea_australis> ;
     rdfs:label "Austral Grass Tree"@en , "Xanthorrhoea australis"@la ;
     dwc:kingdom "Plantae" ;

@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 314960,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\xanthorrhoea-australis-20261121-015837-708809\\xanthorrhoea-australis.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/xanthorrhoea-australis-20261121-015837-708809/xanthorrhoea-australis.10d",
     "sha256": "fdde873afc1ecd4cfa40bbee40e630078d3b725f969ff47559f8d2c0af8b12df"
   },
   "textures": {

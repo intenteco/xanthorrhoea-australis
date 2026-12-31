@@ -1,7 +1,7 @@
 {
   "slug": "xanthorrhoea-australis",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\xanthorrhoea-australis",
+  "local_path": "<workspace>\eco-intent\\xanthorrhoea-australis",
   "target_github_repo": "https://github.com/intenteco/xanthorrhoea-australis",
   "family_id": "flora_canopy_shrub",
   "batch_wave": "Wave 2 — IntentEco Fauna & Canopy Taxa Upgrade",

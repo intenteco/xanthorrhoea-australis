@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:xanthorrhoea-australis:> .
 
 qualia:xanthorrhoea_australis a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:xanthorrhoea_australis> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:xanthorrhoea_australis> ;
     dct:title "Xanthorrhoea australis (Austral Grass Tree) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dcat:landingPage <https://github.com/intenteco/xanthorrhoea-australis> ;
