@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 802944,
-    "path": "\\\\?\\C:\\github\\eco-intent\\xanthorrhoea-australis\\dist\\xanthorrhoea-australis-pbr.10d",
+    "path": "xanthorrhoea-australis/dist/xanthorrhoea-australis-pbr.10d",
     "sha256": "47e75c51bd12d3c9ba6d282f018d41213b35770d6395ff4621ce9528d33f1548"
   },
   "textures": {
     "asset_key": "outputs/xanthorrhoea-australis-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\xanthorrhoea-australis\\dist\\xanthorrhoea-australis.hmc",
+    "hmc_path": "xanthorrhoea-australis/dist/xanthorrhoea-australis.hmc",
     "hmc_sha256": "c5a4cda87aa83bac02517a2e4a077acdf6a972a07a62e43570efab8d70f863b4",
     "requested": 0,
     "resident": 0
